@@ -1,0 +1,20 @@
+name: ✨ Melhoria
+description: Ideia para melhorar ou acrescentar algo
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: O que hoje atrapalha ou falta.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposta
+      description: Como você imagina que deveria funcionar.
+  - type: textarea
+    id: done
+    attributes:
+      label: Como saberemos que está pronto
